@@ -12,6 +12,11 @@ Copy any checklist directly into your GitHub Issues, Notion, or Linear board bef
 | **02** | [China NNN Red-Flags & Factory Vetting Checklist](./checklists/02-china-nnn-and-factory-vetting.md) | Sending CAD/Gerber files, paying injection-mold deposits, or verifying a Shenzhen supplier via `gsxt.gov.cn` | [Buyer-Side China NNN Guide](https://shenzhenaihardware.com/nnn-agreement-china) · [GSXT Factory Verification SOP](https://shenzhenaihardware.com/shenzhen-sourcing-agent) |
 | **03** | [Shenzhen Entry, Foreign Payments & Huaqiangbei Checklist](./checklists/03-shenzhen-entry-and-huaqiangbei-field-checklist.md) | Flying into Shenzhen or crossing from Hong Kong for component sourcing and factory visits | [2026–2027 Visa & Payment Matrix](https://shenzhenaihardware.com/shenzhen-visa-payment-guide) · [Huaqiangbei Building Map](https://shenzhenaihardware.com/huaqiangbei-electronics-market) |
 
+## Companion Open Benchmarks & Calculator
+
+- [JLCPCB vs. PCBWay vs. Seeed Fusion 3-Fab Benchmark](https://shenzhenaihardware.com/pcbway-vs-jlcpcb) — Same-board (`60×45mm` ESP32-S3 + ICS-43434) dated bare-board, US DDP/DDU freight, and turnkey PCBA quote breakdown across 5 / 50 / 500 units.
+- [Shenzhen PCBA & Compliance Landed-Cost Calculator](https://shenzhenaihardware.com/landed-cost-calculator) — Open static-first estimator for EXW + Section 301 duty + freight + FCC/UN38.3 compliance amortization across 5 / 50 / 500 / 3,000 tiers (shareable URL parameters, no login).
+
 ## Principles & Scope Boundaries
 
 - **Zero affiliate commissions**: We take no referral fees or kickbacks from JLCPCB, LCSC, PCBWay, Seeed Fusion, inspection agencies (V-Trust, QIMA, Sofeast, HQTS), or factories.
