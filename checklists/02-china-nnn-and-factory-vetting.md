@@ -23,7 +23,7 @@ Use this checklist before sending CAD, Gerber, firmware, or BOM files — and be
 ## Part 2 · Buyer-Side China NNN & Tooling Red-Flag Screen
 
 - [ ] **Cover all three N's (Non-Disclosure, Non-Use, Non-Circumvention)**: Standard Western NDAs focus on third-party leaks while leaving factory self-manufacturing and direct customer solicitation uncovered.
-- [ ] **Require bilingual EN/CN text where Chinese prevails**: PRC courts and CIETAC tribunals operate in Chinese; English-only contracts invite costly translation delays.
+- [ ] **Require bilingual EN/CN text where Chinese prevails**: PRC courts operate in Chinese; CIETAC allows party-agreed procedural language under 2024 Arbitration Rules Article 84 (defaulting to Chinese only if unspecified), so Chinese-prevailing contract text prevents translation delays.
 - [ ] **Specify enforceable PRC governing law + dispute forum**: Your forum clause (PRC court where supplier assets sit, or CIETAC arbitration) determines whether a judgment is practically collectible.
 - [ ] **Require the official round red Company Chop (`公章`)**: A sales rep's English signature alone rarely binds a PRC corporate entity.
 - [ ] **Include fixed liquidated damages (`违约金`)**: PRC courts favor pre-agreed liquidated damages over speculative lost Western profit calculations.

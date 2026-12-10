@@ -12,7 +12,7 @@ Practical pre-departure checklist for overseas hardware founders visiting Shenzh
 
 ## A. Entry Path & Border Port Verification
 
-- [ ] **Check 30-day visa-free eligibility by passport**: Ordinary passport holders from eligible countries (including UK & Canada added Feb 17, 2026, EU/Schengen, Australia, NZ, Japan, South Korea, plus Singapore mutual visa-free) can enter via any open Shenzhen port.
+- [ ] **Check 30-day visa-free eligibility by passport**: Ordinary passport holders from eligible countries (including UK & Canada added Feb 17, 2026, Listed EU countries **excluding Czechia & Lithuania**, Australia, NZ, Japan, South Korea — unilateral notice extended through Dec 31, 2028 — plus Singapore mutual visa-free) can enter via any open Shenzhen port.
 - [ ] **US passport holders — confirm non-30-day entry path**: US citizens are *not* on the 30-day unilateral visa-free list; plan either a pre-arranged M/L visa, a **240-hour visa-free transit** (`Country A → Shenzhen → Country C` confirmed onward ticket), or the **5-Day Shenzhen SEZ Port VOA** at eligible ports (Luohu / Huanggang / Shekou).
 - [ ] **Respect the Dongguan / Guangzhou red line**: The 5-Day Shenzhen SEZ Port VOA legally restricts travel strictly inside Shenzhen city limits — do **not** cross into Dongguan or Guangzhou for SMT/molding plant visits on a Shenzhen Port VOA.
 - [ ] **Match visa type to actual business activity**: Tourist (L) visas, 5-day Port VOA, and transit waivers do not authorize formal commercial operations; arrange an M business visa for multi-city factory audits.
@@ -20,7 +20,7 @@ Practical pre-departure checklist for overseas hardware founders visiting Shenzh
 ## B. Foreign Payments & Connectivity Setup (Before Boarding)
 
 - [ ] **Verify Alipay & WeChat Pay with foreign Visa/Mastercard BEFORE landing**: Complete passport real-name verification while you still have reliable SMS/email OTP access.
-- [ ] **Know the 200 RMB fee threshold**: Foreign cards linked to Alipay/WeChat typically carry **0% fee on single transactions ≤200 RMB** and **3% fee above 200 RMB** (PBOC guidance).
+- [ ] **Know the 200 RMB fee threshold**: Foreign cards linked to Alipay/WeChat typically carry **0% fee on single transactions ≤200 RMB** and **3% fee above 200 RMB** (PBOC guidance; WeChat Pay's 2026 first-time international card waiver also covers up to **CNY 1,000/day** for **90 consecutive days**).
 - [ ] **Carry CNY 1,000–2,000 backup cash**: Physical Visa/Mastercard swipe terminals are rare in Huaqiangbei component stalls.
 - [ ] **Install offline maps & roaming eSIM**: Set up Amap (高德地图) or Apple Maps + an international roaming eSIM so Gmail, Slack, and Google Docs remain reachable without disruption.
 
